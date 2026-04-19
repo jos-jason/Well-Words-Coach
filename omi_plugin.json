@@ -1,0 +1,16 @@
+{
+  "id": "well-words-coach",
+  "name": "Well Words Coach",
+  "author": "Well Words Coach",
+  "description": "After each conversation, a compassionate AI therapist analyzes the communication patterns — detecting gaslighting, guilt-tripping, stonewalling, contempt, and other harmful dynamics, while also highlighting healthy patterns like empathy and repair. Get honest, growth-oriented insight with no sugarcoating.",
+  "image": "",
+  "capabilities": ["memories"],
+  "memory_prompt": "",
+  "chat_prompt": "",
+  "external_integration": {
+    "triggers_on": "memory_creation",
+    "webhook_url": "https://YOUR_PUBLIC_SERVER_URL/webhook",
+    "setup_completed_url": "",
+    "setup_instructions_file_path": ""
+  }
+}
